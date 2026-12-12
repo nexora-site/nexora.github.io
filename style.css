@@ -227,3 +227,62 @@ footer span {
     color: #7daeff;
     font-size: 13px;
 }
+/* BUSINESS PROJECT PAGE */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+header h2 {
+    color: #ffffff;
+    letter-spacing: 3px;
+}
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.project {
+    max-width: 800px;
+    margin: 130px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.project .tag {
+    color: #7777ff;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.project h1 {
+    color: white;
+    font-size: 55px;
+    margin: 25px 0;
+}
+
+.project p {
+    color: #aaaaaa;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.project .button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+    background: linear-gradient(90deg, #5555ff, #9b5cff);
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project .button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px #5555ff55;
+}
